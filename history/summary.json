@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.gaplogic.com.ico",
     "slug": "gaplogic",
     "status": "up",
-    "uptime": "84.10%",
+    "uptime": "84.11%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.35%",
-    "uptimeYear": "56.68%",
-    "time": 1406,
-    "timeDay": 4045,
-    "timeWeek": 3310,
-    "timeMonth": 3746,
-    "timeYear": 1816,
+    "uptimeYear": "56.96%",
+    "time": 1411,
+    "timeDay": 3161,
+    "timeWeek": 3337,
+    "timeMonth": 3739,
+    "timeYear": 1824,
     "dailyMinutesDown": {
       "2026-05-06": 283,
       "2026-05-05": 1440,
@@ -173,7 +173,6 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
       "2026-11-03": 285
     }
   },
@@ -183,7 +182,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.facturasgratis.ml.ico",
     "slug": "facturasgratis",
     "status": "down",
-    "uptime": "26.49%",
+    "uptime": "26.48%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -194,7 +193,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-29": 381,
+      "2026-11-30": 421,
+      "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
@@ -557,8 +557,7 @@
       "2025-12-04": 1440,
       "2025-12-03": 1440,
       "2025-12-02": 1440,
-      "2025-12-01": 1440,
-      "2025-11-30": 1440
+      "2025-12-01": 1440
     }
   },
   {
@@ -573,10 +572,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 3052,
-    "timeDay": 2783,
-    "timeWeek": 3079,
-    "timeMonth": 2876,
-    "timeYear": 2978,
+    "timeDay": 3613,
+    "timeWeek": 3013,
+    "timeMonth": 2906,
+    "timeYear": 2981,
     "dailyMinutesDown": {
       "2026-01-16": 27,
       "2026-01-19": 17
@@ -593,11 +592,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.93%",
-    "time": 2181,
-    "timeDay": 774,
-    "timeWeek": 725,
-    "timeMonth": 716,
-    "timeYear": 2033,
+    "time": 2176,
+    "timeDay": 789,
+    "timeWeek": 731,
+    "timeMonth": 712,
+    "timeYear": 2022,
     "dailyMinutesDown": {
       "2026-06-01": 345,
       "2026-06-02": 636,
