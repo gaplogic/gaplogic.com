@@ -9,12 +9,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "60.05%",
-    "time": 1463,
-    "timeDay": 3724,
-    "timeWeek": 3601,
-    "timeMonth": 3376,
-    "timeYear": 1925,
+    "uptimeYear": "60.33%",
+    "time": 1467,
+    "timeDay": 3271,
+    "timeWeek": 3398,
+    "timeMonth": 3383,
+    "timeYear": 1933,
     "dailyMinutesDown": {
       "2026-05-06": 283,
       "2026-05-05": 1440,
@@ -161,7 +161,6 @@
       "2025-12-15": 1440,
       "2025-12-14": 1440,
       "2025-12-13": 1440,
-      "2025-12-12": 1440,
       "2026-11-03": 285
     }
   },
@@ -171,7 +170,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.facturasgratis.ml.ico",
     "slug": "facturasgratis",
     "status": "down",
-    "uptime": "26.30%",
+    "uptime": "26.29%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -182,7 +181,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 851,
+      "2026-12-12": 845,
+      "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -545,8 +545,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2025-12-13": 1440,
-      "2025-12-12": 1440
+      "2025-12-13": 1440
     }
   },
   {
@@ -560,10 +559,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 3037,
-    "timeDay": 2721,
-    "timeWeek": 3055,
-    "timeMonth": 3028,
+    "time": 3035,
+    "timeDay": 2589,
+    "timeWeek": 3011,
+    "timeMonth": 3039,
     "timeYear": 2988,
     "dailyMinutesDown": {
       "2026-01-16": 27,
@@ -581,11 +580,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.93%",
-    "time": 2144,
-    "timeDay": 705,
-    "timeWeek": 694,
-    "timeMonth": 699,
-    "timeYear": 1918,
+    "time": 2142,
+    "timeDay": 484,
+    "timeWeek": 671,
+    "timeMonth": 694,
+    "timeYear": 1913,
     "dailyMinutesDown": {
       "2026-06-01": 345,
       "2026-06-02": 636,
