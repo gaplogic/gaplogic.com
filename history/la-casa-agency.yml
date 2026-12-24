@@ -1,7 +1,7 @@
 url: https://www.lacasa.net/
-status: up
-code: 200
-responseTime: 2577
-lastUpdated: 2026-12-24T03:00:37.391Z
+status: down
+code: 500
+responseTime: 718
+lastUpdated: 2026-12-24T06:02:02.290Z
 startTime: 2022-02-25T19:06:49.000Z
 generator: Upptime <https://github.com/upptime/upptime>
